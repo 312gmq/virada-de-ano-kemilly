@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171126">
+<title>Que 2027 floresça, Kemilly 💜</title>
+<style>
+:root{--night:#171126;--deep:#211632;--lav:#c8a8f0;--pale:#f4eaff;--pink:#f4b9dc;--gold:#e8d4a6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 15%,#49305f 0,#211832 42%,#100d1b 100%);color:var(--pale);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(1px 1px at 10% 20%,#fff 99%,transparent),radial-gradient(1px 1px at 80% 15%,#eadbff 99%,transparent),radial-gradient(2px 2px at 65% 70%,#fff 99%,transparent),radial-gradient(1px 1px at 30% 80%,#d9baff 99%,transparent),radial-gradient(1px 1px at 90% 55%,#fff 99%,transparent);background-size:260px 240px;opacity:.55;animation:stars 18s linear infinite}
+@keyframes stars{to{transform:translateY(-25px)}}
+button{font:inherit;cursor:pointer}
+.intro{position:fixed;z-index:10;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(ellipse at center,#39254f 0,#1c152b 55%,#100d1b 100%);transition:opacity 1.2s ease,visibility 1.2s}
+.intro.hide{opacity:0;visibility:hidden;pointer-events:none}
+.eyebrow{font: .72rem/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#d8c2f2}
+.intro h1{font-weight:400;font-size:clamp(2rem,7vw,3.7rem);margin:12px 0 4px;color:#f7eaff}
+.intro p{max-width:520px;line-height:1.8;color:#d8cbe8}
+.flower-code{width:min(82vw,390px);height:auto;overflow:visible;margin:4px 0}
+.code-line{font:11px ui-monospace,monospace;fill:#d9b8ff;opacity:0;animation:codeIn .5s forwards}
+.code-line:nth-of-type(1){animation-delay:.15s}.code-line:nth-of-type(2){animation-delay:.4s}.code-line:nth-of-type(3){animation-delay:.65s}.code-line:nth-of-type(4){animation-delay:.9s}.code-line:nth-of-type(5){animation-delay:1.15s}.code-line:nth-of-type(6){animation-delay:1.4s}
+@keyframes codeIn{to{opacity:.95}}
+.petals{transform-origin:200px 155px;animation:bloom 2.2s cubic-bezier(.2,.8,.2,1) .8s both}
+@keyframes bloom{0%{transform:scale(.08) rotate(-18deg);opacity:0}65%{transform:scale(1.08) rotate(4deg);opacity:1}100%{transform:scale(1) rotate(0);opacity:1}}
+.heart{font-size:2.6rem;color:#f4b9dc;opacity:0;animation:heartIn .8s ease 2.8s forwards,beat 1.4s ease-in-out 3.6s infinite}
+@keyframes heartIn{to{opacity:1;transform:translateY(0)}from{opacity:0;transform:translateY(14px)}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+.intro-note{opacity:0;animation:fade .9s ease 3.25s forwards}
+@keyframes fade{to{opacity:1}}
+.primary{border:1px solid #d8baf4;background:linear-gradient(135deg,#b994e4,#8d68b7);color:#1d1429;padding:14px 28px;border-radius:999px;letter-spacing:.13em;font: bold .72rem Arial,sans-serif;box-shadow:0 0 30px #b994e455;transition:.25s}
+.primary:hover{transform:translateY(-3px);box-shadow:0 0 38px #d5b3ff88}
+.continue{opacity:0;animation:fade .8s ease 4.1s forwards;margin-top:12px}
+main{width:min(900px,92%);margin:auto;padding:70px 0 55px;text-align:center}
+main .eyebrow{margin-bottom:14px}
+h2{font-size:clamp(2.4rem,7vw,4.8rem);font-weight:400;line-height:1.05;margin:0;color:#f6eaff}
+.subtitle{color:#d4c1e8;line-height:1.8;max-width:590px;margin:18px auto 28px}
+.hero-flower{width:min(270px,65vw);margin:10px auto 22px;filter:drop-shadow(0 0 22px #c49ae866)}
+.open-letter{margin:10px auto 0}
+.letter{display:none;max-width:700px;margin:38px auto 0;padding:clamp(25px,6vw,52px);border:1px solid #c8a8f055;border-radius:24px;background:linear-gradient(145deg,#ffffff0d,#ffffff05);box-shadow:0 20px 70px #08051066;text-align:left;backdrop-filter:blur(8px);animation:letterIn 1.1s ease both}
+.letter.show{display:block}
+@keyframes letterIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.letter h3{text-align:center;font-size:2rem;font-weight:400;color:#ead8ff;margin:0 0 28px}
+.letter p{font-size:1.08rem;line-height:1.95;color:#eee4f7;margin:0 0 18px}
+.verse{margin:25px 0;padding:16px 18px;border-left:2px solid var(--lav);background:#c8a8f00b;color:#e9d9f7;font-style:italic;line-height:1.7}
+.verse small{display:block;margin-top:7px;color:#c8a8f0;font: .72rem Arial,sans-serif;letter-spacing:.08em}
+.closing{text-align:center!important;color:#f2d9ee!important;font-size:1.2rem!important}
+.signature{text-align:center;color:#d8c0ef!important;margin-top:28px!important}
+footer{padding:10px 20px 35px;text-align:center;color:#a99ab9;font: .72rem Arial,sans-serif;letter-spacing:.08em}
+@media(max-width:520px){main{padding-top:48px}.letter p{font-size:1rem}.flower-code{width:90vw}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<section class="intro" id="introScreen" aria-label="Animação de abertura">
+  <div class="eyebrow">um desejo em forma de flor</div>
+  <h1>Para você, Kemilly</h1>
+  <p>Há sentimentos que começam em silêncio — como uma flor que encontra seu tempo para florescer.</p>
+  <svg class="flower-code" viewBox="0 0 400 330" role="img" aria-label="Um lírio lilás se formando com linhas de código">
+    <defs>
+      <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ff"/><stop offset=".45" stop-color="#d9b5fa"/><stop offset="1" stop-color="#936bbd"/></linearGradient>
+      <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8d5a2"/><stop offset="1" stop-color="#668d75"/></linearGradient>
+      <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <g class="petals" filter="url(#glow)" fill="url(#petal)" stroke="#f1d9ff" stroke-width="1.5">
+      <path d="M200 160 C145 130 145 55 190 25 C213 65 220 112 200 160Z"/>
+      <path d="M200 160 C220 95 278 62 310 92 C292 139 246 165 200 160Z"/>
+      <path d="M200 160 C265 145 320 180 307 220 C258 226 218 199 200 160Z"/>
+      <path d="M200 160 C222 220 190 278 151 270 C135 225 158 184 200 160Z"/>
+      <path d="M200 160 C150 205 88 185 85 145 C126 117 173 128 200 160Z"/>
+      <path d="M200 160 C164 106 178 48 216 36 C247 78 235 128 200 160Z" opacity=".72"/>
+    </g>
+    <path d="M200 157 C198 220 205 270 195 320" fill="none" stroke="url(#stem)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M198 250 C150 214 122 231 123 260 C151 271 178 264 198 250Z" fill="#789d7b" stroke="#b8d5a2" stroke-width="1.5"/>
+    <path d="M200 279 C245 240 276 251 275 279 C247 294 220 290 200 279Z" fill="#789d7b" stroke="#b8d5a2" stroke-width="1.5"/>
+    <g stroke="#f7d8a5" stroke-width="2" stroke-linecap="round"><path d="M198 155L174 120"/><path d="M201 155L223 116"/><path d="M200 158L240 148"/></g>
+    <g fill="#f7d8a5"><circle cx="174" cy="120" r="4"/><circle cx="223" cy="116" r="4"/><circle cx="240" cy="148" r="4"/></g>
+    <g>
+      <text class="code-line" x="8" y="42">const carinho = "sincero";</text>
+      <text class="code-line" x="235" y="52">function florescer() {</text>
+      <text class="code-line" x="250" y="69">return esperança;</text>
+      <text class="code-line" x="8" y="290">if (novoAno) { bloom(); }</text>
+      <text class="code-line" x="12" y="307"> // no seu tempo, sem pressa</text>
+      <text class="code-line" x="248" y="310"> &lt;/flower&gt;</text>
+    </g>
+  </svg>
+  <div class="heart" aria-hidden="true">♡</div>
+  <p class="intro-note">Antes das palavras, um pequeno sinal de carinho.<br>Que seu novo ano floresça. 💜</p>
+  <div class="continue"><button class="primary" id="continueBtn">CONTINUAR ✧</button></div>
+</section>
+
+<main>
+  <div class="eyebrow">uma mensagem feita com carinho</div>
+  <h2>Que 2027<br>floresça</h2>
+  <p class="subtitle">Para Kemilly — que o novo ano chegue com leveza, coragem e motivos bonitos para sorrir.</p>
+  <svg class="hero-flower" viewBox="0 0 220 250" aria-hidden="true">
+    <defs><linearGradient id="hf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ff"/><stop offset="1" stop-color="#a77acb"/></linearGradient></defs>
+    <g fill="url(#hf)" stroke="#ead5ff" stroke-width="1">
+      <path d="M110 120C65 92 75 35 105 15c25 31 26 76 5 105Z"/><path d="M110 120c-5-48 32-87 66-73-1 42-29 72-66 73Z"/><path d="M110 120c44-26 88-4 86 28-39 19-72 3-86-28Z"/><path d="M110 120c28 42 7 88-25 91-23-36-10-71 25-91Z"/><path d="M110 120c-44 23-83-4-77-37 40-16 71 0 77 37Z"/>
+    </g><path d="M110 120Q108 185 112 244" fill="none" stroke="#91b58f" stroke-width="5" stroke-linecap="round"/><path d="M110 192q-42-32-62-4 30 28 62 4M111 216q38-34 62-11-27 34-62 11" fill="#789d7b"/>
+  </svg>
+  <button class="primary open-letter" id="openLetterBtn">ABRIR MINHA MENSAGEM</button>
+
+  <article class="letter" id="letter">
+    <h3>Para você, Kemilly ♡</h3>
+    <p>Antes de qualquer coisa, quero desejar que 2027 seja um ano gentil com você. Que não seja apenas a mudança de um número no calendário, mas o começo de dias mais leves, de recomeços sinceros e de momentos em que seu coração possa descansar.</p>
+    <p>Eu sei que nem sempre é fácil explicar o que sentimos. Existem dias difíceis que ninguém percebe, batalhas que acontecem em silêncio e dores que a gente nem sabe como colocar em palavras. Por isso, meu desejo é que você nunca se esqueça de que merece cuidado, paz e coisas boas.</p>
+    <p>Uma das primeiras coisas que fiz por você foi orar. E continuo fazendo isso: pedindo a Deus que cuide de você, ilumine seus caminhos e coloque serenidade no seu coração. Não faço isso esperando algo em troca. É simplesmente uma forma sincera de desejar o seu bem.</p>
+    <div class="verse">“Olhai para os lírios do campo, como eles crescem; não trabalham nem fiam.”<small>MATEUS 6:28</small></div>
+    <p>Escolhi os lírios porque eles me lembram que cada coisa tem seu tempo para florescer. Nem toda fase bonita começa sendo fácil, e nem toda espera significa que nada está acontecendo. Às vezes, crescer também é aprender a respirar, recomeçar e confiar.</p>
+    <div class="verse">“Perto está o Senhor dos que têm o coração quebrantado.”<small>SALMOS 34:18</small></div>
+    <p>Que, nos dias em que você se sentir cansada, encontre força para continuar. Que Deus esteja perto até mesmo nas horas em que faltarem palavras, e que você encontre pessoas e motivos que façam a vida parecer mais leve.</p>
+    <div class="verse">“O Senhor te abençoe e te guarde.”<small>NÚMEROS 6:24</small></div>
+    <p class="closing">Que Deus faça florescer em você tudo aquilo que a tristeza tentou apagar.</p>
+    <p class="signature">Com carinho,<br><strong>Gabriel ♡</strong></p>
+  </article>
+</main>
+<footer>feito com carinho · um novo ano, novas possibilidades</footer>
+<script>
+const intro = document.getElementById('introScreen');
+document.getElementById('continueBtn').addEventListener('click', () => {
+  intro.classList.add('hide');
+  window.setTimeout(() => intro.remove(), 1300);
+});
+document.getElementById('openLetterBtn').addEventListener('click', () => {
+  const letter = document.getElementById('letter');
+  letter.classList.add('show');
+  document.getElementById('openLetterBtn').textContent = 'MENSAGEM ABERTA ♡';
+  document.getElementById('openLetterBtn').disabled = true;
+  letter.scrollIntoView({behavior:'smooth',block:'start'});
+});
+</script>
+</body>
+</html>
